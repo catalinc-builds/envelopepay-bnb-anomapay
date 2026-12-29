@@ -2,6 +2,8 @@
 
 > Built for the **BNB Chain Privacy Hackathon — AnomaPay Track ("Onchain Privacy Made Easy")**
 
+**Live app:** [Try EnvelopePay](https://catalinc-builds.github.io/envelopepay-bnb-anomapay/) · **Video pitch:** [Download MP4 (2:27)](https://github.com/catalinc-builds/envelopepay-bnb-anomapay/releases/download/v1.0.0/envelopepay-pitch.mp4) · [Release page](https://github.com/catalinc-builds/envelopepay-bnb-anomapay/releases/tag/v1.0.0)
+
 EnvelopePay makes AnomaPay's shielded ERC-20 payments effortless for everyday BNB Chain users. Send **claimable private gift links (with QR codes)** and execute **atomic multi-recipient recurring payouts** without exposing your wallet balance, net worth, or counterparties on BscScan.
 
 ## Why EnvelopePay?

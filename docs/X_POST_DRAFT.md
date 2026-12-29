@@ -1,21 +1,17 @@
-# X Post Draft — EnvelopePay (BNB Chain Privacy Hackathon · AnomaPay Track)
+# X Post — EnvelopePay (BNB Chain Privacy Hackathon · AnomaPay Track)
 
 ## Primary Post (Single Post — Ready to Copy)
 
-Sending a crypto gift or paying contributors on BNB Chain shouldn't leak your entire wallet balance on BscScan.
+```text
+Meet EnvelopePay on @BNBCHAIN, powered by @AnomaPay: private gift links, shielded recurring payouts, and a Privacy X-Ray.
 
-Meet **EnvelopePay** — built for the #BNBPrivacyHackathon (@BNBCHAIN) on the @anoma AnomaPay track:
+Try it: https://catalinc-builds.github.io/envelopepay-bnb-anomapay/
+Code: https://github.com/catalinc-builds/envelopepay-bnb-anomapay
 
-🧧 **Private Gift Envelopes**: Shareable `#claim=` links & QR codes powered by ephemeral AnomaPay keyrings — zero sender-to-recipient link onchain
-🔁 **Recurring Shielded Payouts**: Atomic multi-recipient private payroll in one AnomaPay action
-🔍 **BscScan vs. Shielded X-Ray**: Live side-by-side view of what the public chain sees vs. what stays private
+#BNBPrivacyHackathon
+```
 
-Built with real `@anomaorg/anoma-app-sdk` + Rust ARM WASM running in your browser. Try the zero-setup demo 👇
-
-🌐 Demo: <GITHUB_PAGES_URL>
-💻 Code: <GITHUB_REPO_URL>
-
-#BNBChain #AnomaPay #OnchainPrivacy #Web3
+278 characters without URL shortening; 206 characters under X's counting, where each URL counts as 23. Not yet published.
 
 ---
 

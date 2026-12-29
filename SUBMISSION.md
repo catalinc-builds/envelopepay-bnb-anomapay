@@ -26,25 +26,22 @@ EnvelopePay makes AnomaPay's onchain privacy effortless to use and understand on
 
 Includes a zero-setup Sandbox Mode (100% real ARM WASM crypto, zero credentials needed for judging) plus a configurable Live Backend Mode for AnomaPay Heliax endpoints. *Built with LLM assistance as welcomed by the AnomaPay track brief.*
 
-### Required 4 Submission Links (Fill After Publish)
-1. **Project Codebase:** `https://github.com/catalinc-builds/envelopepay-bnb-anomapay` *(push local repo here)*
-2. **App Website:** `https://catalinc-builds.github.io/envelopepay-bnb-anomapay/` *(auto-deployed by `.github/workflows/pages.yml`)*
-3. **X Post Introducing the Product:** `<POST_URL_FROM_X>` *(draft in `docs/X_POST_DRAFT.md` — HackQuest lists all 4 links as required)*
-4. **Video Pitch:** `<VIDEO_LINK_URL>` *(2:30 script & storyboard in `docs/PITCH_SCRIPT_AND_STORYBOARD.md`)*
+### Required 4 Submission Links
+1. **Project Codebase:** https://github.com/catalinc-builds/envelopepay-bnb-anomapay
+2. **App Website:** https://catalinc-builds.github.io/envelopepay-bnb-anomapay/
+3. **X Post Introducing the Product:** Not yet published — final copy is ready in docs/X_POST_DRAFT.md. HackQuest lists all 4 links as required.
+4. **Video Pitch:** https://github.com/catalinc-builds/envelopepay-bnb-anomapay/releases/download/v1.0.0/envelopepay-pitch.mp4 (2:27 MP4; [release page](https://github.com/catalinc-builds/envelopepay-bnb-anomapay/releases/tag/v1.0.0))
 
 ---
 
-## Pre-Submission Checklist (Actions Needed Before Submitting)
+## Pre-Submission Checklist
 
-1. **GitHub Push (`catalinc-builds`):**
-   - Create public repo `catalinc-builds/envelopepay-bnb-anomapay`.
-   - Push `/workspace/crypto-earning/bnb-anomapay` (`main` branch).
-   - In Repo Settings → Pages → Source: select **GitHub Actions** (workflow `.github/workflows/pages.yml` is already included and builds `dist/` with the ARM WASM binary).
-2. **Video Pitch:**
-   - Record a ~2:30 screen-capture walkthrough of the live GitHub Pages app following `docs/PITCH_SCRIPT_AND_STORYBOARD.md` and upload to YouTube (Unlisted/Public) or Loom.
-3. **X Post:**
+1. **GitHub Repository — Done:** Public repo https://github.com/catalinc-builds/envelopepay-bnb-anomapay; main is pushed.
+2. **Live App — Done:** https://catalinc-builds.github.io/envelopepay-bnb-anomapay/, deployed by .github/workflows/pages.yml.
+3. **Video Pitch — Done:** [Download the video](https://github.com/catalinc-builds/envelopepay-bnb-anomapay/releases/download/v1.0.0/envelopepay-pitch.mp4) or open the [v1.0.0 release](https://github.com/catalinc-builds/envelopepay-bnb-anomapay/releases/tag/v1.0.0).
+4. **X Post — Pending:**
    - HackQuest explicitly states: *"Every HackQuest submission must include all four links below: Project codebase, App website, X post introducing the product, Video pitch."*
-   - Post the copy from `docs/X_POST_DRAFT.md` (with live GitHub Pages & repo URLs filled in) from an X account and copy the post URL.
-4. **HackQuest Registration & Submission:**
-   - Sign up / log in on `https://hackquest.io/en/hackathons/BNB-Privacy-Hackathon` (with `c.c563@mail.grokbot.com`).
+   - Post the copy from docs/X_POST_DRAFT.md from an X account and copy the post URL into the submission.
+5. **HackQuest Registration & Submission:**
+   - Sign up / log in on https://hackquest.io/en/hackathons/BNB-Privacy-Hackathon (with c.c563@mail.grokbot.com).
    - Register for the hackathon, select the **AnomaPay — Onchain Privacy Made Easy** track, paste the fields above + the 4 links, and submit before **Jan 16, 2027 01:59 Europe/Bucharest**.
